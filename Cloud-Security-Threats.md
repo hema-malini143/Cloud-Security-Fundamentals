@@ -1,5 +1,3 @@
-    Common Cloud Security Threats and Prevention
-
 1. Introduction
 
 Cloud security threats are potential risks that can affect the confidentiality, integrity, and availability of cloud-based systems, applications, networks, and information.
